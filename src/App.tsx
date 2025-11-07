@@ -1,8 +1,18 @@
+import CardScaleDownEffect from "./components/CardScaleDownEffect";
+
 function App() {
   return (
-    <div>
-      <h1 className="text-red-900"> hello world</h1>
-    </div>
+    <main>
+      <section className="min-h-screen flex items-center justify-center">
+        <h1 className="text-5xl font-semibold">Card Scroll Scaledown Effect</h1>
+      </section>
+
+      <CardScaleDownEffect />
+
+      <section className="min-h-screen flex items-center justify-center">
+        <h1 className="text-5xl font-semibold">The end</h1>
+      </section>
+    </main>
   );
 }
 
